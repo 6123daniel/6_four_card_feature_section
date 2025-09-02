@@ -1,0 +1,140 @@
+:root {
+    --Red: hsl(0, 78%, 62%);
+    --Cyan: hsl(180, 62%, 55%);
+    --Orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+
+    --Grey500: hsl(234, 12%, 34%);
+    --Grey400: hsl(212, 6%, 44%);
+    --White: hsl(0, 0%, 100%);
+
+    font-family: "Poppins";
+    font-size: 15px;
+    color: var(--Grey500);
+    /* - Weights: 200, 400, 600 */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    /* border: 1px red solid; */
+    margin: 0;
+    padding: 0;
+}
+
+.heading1, .heading2 {
+    font-size: 3rem;
+    text-align: center;
+}
+
+.heading1 {
+    font-weight: 200;
+}
+
+.heading2 {
+    font-weight: 600;
+}
+
+body > p {
+    font-weight: 400;
+    flex-basis: 2em;
+    max-width: 35em;
+    text-align: center;
+    /* border: 1px solid red; */
+}
+
+h2 {
+    /* border: 1px solid red; */
+    margin: 0 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    /* border: 1px red solid; */
+    align-items: stretch;
+    max-width: 85em;
+    justify-content: space-between;
+    margin: 2em;
+    min-height:35em;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    max-width: 31%;
+    /* border: 1px red solid; */
+    flex: 1 1;
+
+}
+
+.column1, .column3{
+    justify-content: space-around;
+
+}
+
+.column2 {
+    justify-content: space-between;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding:2em;
+    /* border:1px solid red; */
+    border-radius: 5px;
+    box-shadow: 0 4px 10px -2px var(--Grey400);
+    height: 17em;
+    margin-bottom: 2em;
+}
+
+.card1 {
+    border-top: 5px solid var(--Cyan);
+}
+
+.card2 {
+    border-top: 5px solid var(--Red);
+}
+
+.card3 {
+    border-top: 5px solid var(--Orange);
+}
+
+.card4 {
+    border-top: 5px solid var(--Blue);
+}
+
+.card > img {
+    width: 4em;
+    /* border: 1px solid red; */
+    align-self: flex-end;
+}
+
+@media screen and (max-width: 900px) {
+    body {
+        height: auto;
+    }
+    .container {
+        flex-direction: column;
+        /* border: 1px red solid; */
+        align-items: flex-start;
+        justify-content: flex-start;
+        
+    }
+    .column {
+        min-width: 80%;
+        align-self: center;
+        /* border:1px solid red; */
+        
+    }
+    .heading1, .heading2 {
+        font-size: 2rem;
+    }
+}
